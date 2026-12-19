@@ -2,6 +2,6 @@
 
 int main(void)
 {
-	printf("Lutaaya Isaac\n");
-	return 0;
+    printf("Lutaaya Isaac");
+    return 0;
 }
